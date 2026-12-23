@@ -1,64 +1,105 @@
-![Header](header.png)
-![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) Hi there! I'm Luis Alejandro Bravo Ferreira 
-=====================================================================================================================================================
+<img src="header.svg" alt="Hi, I'm Luis Alejandro Bravo Ferreira — luisalejandrobf" width="100%" />
 
-* 🎓  I'm a Systems Engineering graduate from Pontificia Universidad Javeriana, passionate about building innovative and meaningful tech solutions.  
-* 🌍  Based in Bogotá, Colombia.
-* ✉️  Feel free to reach me at [luisalejandrobravoferreira@gmail.com](mailto:luisalejandrobravoferreira@gmail.com) or connect with me on [LinkedIn](https://www.linkedin.com/in/luisalejandrobravoferreira/).
-* 🤝  Open to collaborating on Interesting and impactful projects!
-* 💼  Check out my portfolio [here](https://luisalejandrobf.vercel.app/).
-* ⚡  Fun fact: I was going to tell you a joke about time travel, but you didn't like it 😔
+Building AI tools that empower people, while owning the cloud-native platforms behind them @ **Amadeus**.
 
-![](https://komarev.com/ghpvc/?username=luisalejandrobf&color=blue&style=&style=flat-square)
-  
-# My Stats ⭐:
-<table style="width: 100%; margin: 0 auto; border-collapse: collapse; border: none;">
-  <tr>
-    <td style="vertical-align: top; text-align: center; width: 50%; border: none;">
-      <div style="display: inline-block; text-align: center;">
-        <img src="https://github-readme-stats.vercel.app/api?username=luisalejandrobf&rank_icon=github&count_private=true&title_color=3382ed&text_color=ffffff&icon_color=0891b2&bg_color=181824&hide_border=true&show_icons=true&card_width=495" height="150" width="495" alt="stats graph" /><br>
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=luisalejandrobf&stroke=ffffff&background=181824&ring=3382ed&fire=3382ed&currStreakNum=ffffff&currStreakLabel=3382ed&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" height="150" width="495" alt="streak graph" />
-      </div>
-    </td>
-    <td style="width: 50%; border: none;">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=luisalejandrobf&layout=donut&title_color=3382ed&text_color=ffffff&icon_color=0891b2&bg_color=181824&hide_border=true&show_icons=true&langs_count=10" height="300" width="495" alt="languages graph" />
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://luisalejandrobf.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-161b22?style=flat-square&logo=vercel&logoColor=f0f6fc" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/luisalejandrobravoferreira/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4YmRmOCI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OVYxNGMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N2gtMy41NTRWOUgxMi43NnYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjEgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn" /></a>
+  <a href="mailto:luisalejandrobravoferreira@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=luisalejandrobf&color=1f6feb&labelColor=161b22&style=flat-square&label=Views" alt="Profile views" />
+</p>
 
+* 🎓 Systems Engineering graduate from **Pontificia Universidad Javeriana**
+* 🌍 Based in **Bogotá, Colombia**
+* 🤝 Open to collaborating on interesting and impactful projects
+* ⚡ Fun fact: I was going to tell you a joke about time travel, but you didn't like it 😔
 
 ---
 
-# 💻 Tech Stack:
-### Programming Languages:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
+### Tech Stack
 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Typescript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)  ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+**AI Developer Tools**
+<p>
+  <img src="https://img.shields.io/badge/Claude_Code-161b22?style=flat-square&logo=claude&logoColor=D97757" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/Codex-161b22?style=flat-square&logo=gnubash&logoColor=10A37F" alt="Codex" />
+  <img src="https://img.shields.io/badge/GitHub_Copilot-161b22?style=flat-square&logo=githubcopilot&logoColor=f0f6fc" alt="GitHub Copilot" />
+  <img src="https://img.shields.io/badge/Copilot_CLI-161b22?style=flat-square&logo=github&logoColor=f0f6fc" alt="Copilot CLI" />
+  <img src="https://img.shields.io/badge/Amazon_Kiro-161b22?style=flat-square&logo=probot&logoColor=58a6ff" alt="Amazon Kiro" />
+  <img src="https://img.shields.io/badge/Google_Antigravity-161b22?style=flat-square&logo=google&logoColor=4285F4" alt="Google Antigravity" />
+</p>
 
-![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%230095D5.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Scala](https://img.shields.io/badge/scala-%23DC322F.svg?style=for-the-badge&logo=scala&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white)
+**Applied AI & Data**
+<p>
+  <img src="https://img.shields.io/badge/LangChain-161b22?style=flat-square&logo=langchain&logoColor=2dd4bf" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Milvus-161b22?style=flat-square&logo=milvus&logoColor=00A1EA" alt="Milvus" />
+  <img src="https://img.shields.io/badge/Pinecone-161b22?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzU4YTZmZiI%2BPHBvbHlnb24gcG9pbnRzPSIxMiwyIDUsMTIgOSwxMiA2LDIwIDE4LDIwIDE1LDEyIDE5LDEyIi8%2BPC9zdmc%2B" alt="Pinecone" />
+  <img src="https://img.shields.io/badge/TensorFlow-161b22?style=flat-square&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/pandas-161b22?style=flat-square&logo=pandas&logoColor=a78bfa" alt="pandas" />
+  <img src="https://img.shields.io/badge/Couchbase-161b22?style=flat-square&logo=couchbase&logoColor=EA2328" alt="Couchbase" />
+  <img src="https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=60a5fa" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql&logoColor=38bdf8" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Power_BI-161b22?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0YyQzgxMSI%2BPHJlY3QgeD0iMyIgeT0iMTIiIHdpZHRoPSI0IiBoZWlnaHQ9IjkiIHJ4PSIxIi8%2BPHJlY3QgeD0iMTAiIHk9IjciIHdpZHRoPSI0IiBoZWlnaHQ9IjE0IiByeD0iMSIvPjxyZWN0IHg9IjE3IiB5PSIzIiB3aWR0aD0iNCIgaGVpZ2h0PSIxOCIgcng9IjEiLz48L3N2Zz4%3D" alt="Power BI" />
+</p>
 
-### Frameworks and Tools:
-![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-F2F4F9?style=for-the-badge&logo=spring-boot) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![UNITY](https://img.shields.io/badge/Unity-%2320232a.svg?style=for-the-badge&logo=unity&logoColor=white) ![ANDROID](https://img.shields.io/badge/android-%2320232a.svg?style=for-the-badge&logo=android&logoColor=%a4c639) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
+**Languages & Full-Stack**
+<p>
+  <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java" />
+  <img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/C++-161b22?style=flat-square&logo=cplusplus&logoColor=00599C" alt="C++" />
+  <img src="https://img.shields.io/badge/Quarkus-161b22?style=flat-square&logo=quarkus&logoColor=4695EB" alt="Quarkus" />
+  <img src="https://img.shields.io/badge/Angular-161b22?style=flat-square&logo=angular&logoColor=DD0031" alt="Angular" />
+  <img src="https://img.shields.io/badge/Nx-161b22?style=flat-square&logo=nx&logoColor=60a5fa" alt="Nx" />
+  <img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-161b22?style=flat-square&logo=express&logoColor=f0f6fc" alt="Express.js" />
+  <img src="https://img.shields.io/badge/Flask-161b22?style=flat-square&logo=flask&logoColor=f0f6fc" alt="Flask" />
+  <img src="https://img.shields.io/badge/OpenAPI-161b22?style=flat-square&logo=openapiinitiative&logoColor=6BA539" alt="OpenAPI" />
+</p>
 
-### Databases:
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+**Cloud & DevOps**
+<p>
+  <img src="https://img.shields.io/badge/Kubernetes-161b22?style=flat-square&logo=kubernetes&logoColor=326CE5" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/OpenShift-161b22?style=flat-square&logo=redhatopenshift&logoColor=EE0000" alt="OpenShift" />
+  <img src="https://img.shields.io/badge/Helm-161b22?style=flat-square&logo=helm&logoColor=58a6ff" alt="Helm" />
+  <img src="https://img.shields.io/badge/ArgoCD-161b22?style=flat-square&logo=argo&logoColor=EF7B4D" alt="ArgoCD" />
+  <img src="https://img.shields.io/badge/Terraform-161b22?style=flat-square&logo=terraform&logoColor=844FBA" alt="Terraform" />
+  <img src="https://img.shields.io/badge/Jenkins-161b22?style=flat-square&logo=jenkins&logoColor=D24939" alt="Jenkins" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-161b22?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Renovate-161b22?style=flat-square&logo=renovate&logoColor=60a5fa" alt="Renovate" />
+  <img src="https://img.shields.io/badge/Grafana-161b22?style=flat-square&logo=grafana&logoColor=F46800" alt="Grafana" />
+  <img src="https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/Podman-161b22?style=flat-square&logo=podman&logoColor=a855f7" alt="Podman" />
+  <img src="https://img.shields.io/badge/Huawei_Cloud-161b22?style=flat-square&logo=huawei&logoColor=CF0A2C" alt="Huawei Cloud" />
+</p>
 
-### Operating System:
-![Windows 11](https://img.shields.io/badge/Windows%2011-%230079d5.svg?style=for-the-badge&logo=Windows%2011&logoColor=white)
-![LINUX](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-### Development Tools:
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-
-### Others:
-![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
-
+**Testing & Delivery**
+<p>
+  <img src="https://img.shields.io/badge/Playwright-161b22?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzJFQUMzMyI%2BPHBhdGggZD0iTTEyIDJDNi40OCAyIDIgNi40OCAyIDEyczQuNDggMTAgMTAgMTAgMTAtNC40OCAxMC0xMFMxNy41MiAyIDEyIDJ6bS0yIDE1bC01LTUgMS40MS0xLjQxTDEwIDE0LjE3bDcuNTktNy41OUwxOSA4bC05IDl6Ii8%2BPC9zdmc%2B" alt="Playwright" />
+  <img src="https://img.shields.io/badge/Jest-161b22?style=flat-square&logo=jest&logoColor=C21325" alt="Jest" />
+  <img src="https://img.shields.io/badge/Pytest-161b22?style=flat-square&logo=pytest&logoColor=0A9EDC" alt="Pytest" />
+  <img src="https://img.shields.io/badge/Selenium-161b22?style=flat-square&logo=selenium&logoColor=43B02A" alt="Selenium" />
+  <img src="https://img.shields.io/badge/Robot_Framework-161b22?style=flat-square&logo=robotframework&logoColor=f0f6fc" alt="Robot Framework" />
+  <img src="https://img.shields.io/badge/Bruno-161b22?style=flat-square&logo=bruno&logoColor=F4AA41" alt="Bruno" />
+  <img src="https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/Maven-161b22?style=flat-square&logo=apachemaven&logoColor=C71A36" alt="Maven" />
+  <img src="https://img.shields.io/badge/Jira-161b22?style=flat-square&logo=jira&logoColor=2684FF" alt="Jira" />
+</p>
 
 ---
 
-# 👨‍💻 Currently Learning:
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) 
+### Featured Open Source
+
+* **[ALIE](https://github.com/ALIE-PUJ)** — Open-source academic AI assistant using local LLMs, RAG (`LangChain`, `Milvus`, `Pinecone`), fine-tuning & quantization
+* **[portfolio](https://github.com/luisalejandrobf/portfolio)** — Bilingual personal site built with Next.js, TypeScript & Tailwind CSS
+
+---
+
+### GitHub Stats
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=luisalejandrobf&stroke=ffffff&background=0d1117&ring=3382ed&fire=3382ed&currStreakNum=ffffff&currStreakLabel=3382ed&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e&hide_border=true" height="170" alt="GitHub Streak" />
+  &nbsp;&nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=luisalejandrobf&layout=compact&langs_count=8&title_color=3382ed&text_color=c9d1d9&icon_color=0891b2&bg_color=0d1117&hide_border=true" height="170" alt="Top Languages" />
+</div>
