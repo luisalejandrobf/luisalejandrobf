@@ -91,20 +91,23 @@ function header(t, phone) {
     + text('Amadeus.', pad + width(lines[last], size, 'Regular'), base + last * lead, size, 'SemiBold', t.ink), css)
 }
 
-// ---- link row. The README gives the website card 55% of the width and each tile 15%, so these sizes keep one height.
+// ---- empty images that keep cards apart. The space can't be part of a card, or it would be clickable too.
+const spacer = (w, h) => svg(w, h, '', '')
+
+// ---- link row. In the README: website 54%, tiles 14%, spacers 1.3%. These sizes give them all one height.
 function website(t, phone) {
-  const W = phone ? 187 : 465.3, H = phone ? 60 : 80, nudge = 'animation:a 4s ease-in-out infinite}@keyframes a{0%,70%,100%{transform:translate(0,0)}82%{transform:translate(3px,-3px)}}'
+  const W = phone ? 183.6 : 456.8, H = phone ? 60 : 80, nudge = 'animation:a 4s ease-in-out infinite}@keyframes a{0%,70%,100%{transform:translate(0,0)}82%{transform:translate(3px,-3px)}}'
   return svg(W, H, 'Personal portfolio. Visit my website.', card(0, 0, W, H, t)
     + (phone ? '' : iconTile('globe', t, 18, 18, 44))
     + text('Personal portfolio', phone ? 12 : 78, phone ? 27 : 37, phone ? 14.5 : 19, 'SemiBold', t.ink)
     + text('Visit my website', phone ? 12 : 78, phone ? 45 : 59, phone ? 12.5 : 15, 'Regular', t.muted)
-    + `<g class="a">${phone ? icon('arrow', t.blue, 159, 21, 18, 1.8) : icon('arrow', t.blue, W - 48, 27, 26, 1.9)}</g>`, '.a{' + nudge)
+    + `<g class="a">${phone ? icon('arrow', t.blue, 156, 21, 18, 1.8) : icon('arrow', t.blue, W - 48, 27, 26, 1.9)}</g>`, '.a{' + nudge)
 }
 function linkTile(t, phone, what, views) {
-  const W = phone ? 51 : 126.9, H = phone ? 60 : 80, gap = phone ? 5 : 8, mid = (W + gap) / 2, name = { linkedin: 'LinkedIn', email: 'Email', views: 'Views' }[what]
-  const label = c => text(name, mid, phone ? 45 : 61, phone ? 10 : 14, 'Medium', c, { anchor: .5, max: W - gap - 4 })
-  return svg(W, H, what === 'views' ? `${num(views)} profile views` : name, card(gap, 0, W - gap, H, t) + (what === 'views'
-    ? text(num(views), mid, phone ? 28 : 37, phone ? 13.5 : 21, 'SemiBold', t.blue, { anchor: .5, max: W - gap - 6 }) + label(t.muted)
+  const W = phone ? 47.6 : 118.4, H = phone ? 60 : 80, mid = W / 2, name = { linkedin: 'LinkedIn', email: 'Email', views: 'Views' }[what]
+  const label = c => text(name, mid, phone ? 45 : 61, phone ? 10 : 14, 'Medium', c, { anchor: .5, max: W - 4 })
+  return svg(W, H, what === 'views' ? `${num(views)} profile views` : name, card(0, 0, W, H, t) + (what === 'views'
+    ? text(num(views), mid, phone ? 28 : 37, phone ? 13.5 : 21, 'SemiBold', t.blue, { anchor: .5, max: W - 6 }) + label(t.muted)
     : logo(what, what === 'linkedin' ? t.linkedin : '#EA4335', mid - (phone ? 9 : 11), phone ? 13 : 17, phone ? 18 : 22) + label(t.ink)))
 }
 
@@ -112,7 +115,7 @@ function linkTile(t, phone, what, views) {
 function alie(t, phone) {
   const W = phone ? 340 : 846, H = phone ? 126 : 96
   const lines = phone ? ['Open-source academic AI assistant with local', 'LLMs, RAG (LangChain, Milvus, Pinecone),', 'fine-tuning and quantization'] : ['Open-source academic AI assistant with local LLMs, RAG (LangChain, Milvus, Pinecone),', 'fine-tuning and quantization']
-  return svg(W, H + 6, 'ALIE. ' + lines.join(' '), card(0, 0, W, H, t) + (phone
+  return svg(W, H, 'ALIE. ' + lines.join(' '), card(0, 0, W, H, t) + (phone
     ? iconTile('cap', t, 14, 14, 36) + text('ALIE', 62, 39, 19, 'SemiBold', t.blue) + lines.map((l, i) => text(l, 14, 72 + i * 19, 14, 'Regular', t.muted)).join('')
     : iconTile('cap', t, 18, 22, 52) + text('ALIE', 86, 37, 19, 'SemiBold', t.blue) + lines.map((l, i) => text(l, 86, 59 + i * 20, 14.5, 'Regular', t.muted)).join('')))
 }
@@ -122,12 +125,13 @@ const REPOS = {
   bd: ['ALIE_BD', ['Relational, document', 'and vector data']],
   k8s: ['ALIE_BaseDespliegueK8s', ['Kubernetes', 'deployment setup']],
 }
-// Two per row at 50% each: the gaps beside and below the cards are part of the images.
-function repo(t, phone, key, i) {
-  const [name, lines] = REPOS[key], W = phone ? 170 : 423, H = phone ? 112 : 80, gap = phone ? 4 : 6, x = i % 2 ? gap : 0
-  return svg(W, H + 6, `${name}: ${lines.join(' ')}`, card(x, 0, W - gap, H, t) + (phone
-    ? iconTile(key, t, x + 12, 12, 30) + text(name, x + 12, 62, 13.5, 'SemiBold', t.blue, { max: W - gap - 22 }) + lines.map((l, j) => text(l, x + 12, 80 + j * 16, 12.5, 'Regular', t.muted)).join('')
-    : iconTile(key, t, x + 18, 18, 44) + text(name, x + 78, 37, 16.5, 'SemiBold', t.blue) + text(lines.join(' '), x + 78, 58, 14, 'Regular', t.muted)))
+// In the README: two cards at 49.3% with a 1.4% spacer between them, which is taller to keep the rows apart.
+const REPO = { desktop: [417, 80], phone: [167.6, 112] }
+function repo(t, phone, key) {
+  const [name, lines] = REPOS[key], [W, H] = REPO[phone ? 'phone' : 'desktop']
+  return svg(W, H, `${name}: ${lines.join(' ')}`, card(0, 0, W, H, t) + (phone
+    ? iconTile(key, t, 12, 12, 30) + text(name, 12, 62, 13.5, 'SemiBold', t.blue, { max: W - 22 }) + lines.map((l, j) => text(l, 12, 80 + j * 16, 12.5, 'Regular', t.muted)).join('')
+    : iconTile(key, t, 18, 18, 44) + text(name, 78, 37, 16.5, 'SemiBold', t.blue) + text(lines.join(' '), 78, 58, 14, 'Regular', t.muted)))
 }
 
 // ---- tech stack: one image per group, with its badges wrapped into rows
@@ -199,14 +203,18 @@ function stats(t, phone, s) {
 
 /** Every image as {file name: svg}. */
 export function draw(s) {
-  const files = {}
+  const files = {
+    'space-links.svg': spacer(11, 60),
+    'space-repos.svg': spacer(11.8, REPO.desktop[1] + 12),
+    'space-repos-phone.svg': spacer(4.8, REPO.phone[1] + 8),
+  }
   for (const [theme, t] of Object.entries(THEMES)) for (const phone of [false, true]) {
     const put = (name, body) => { files[`${name}-${theme}${phone ? '-phone' : ''}.svg`] = body }
     put('header', header(t, phone))
     put('website', website(t, phone))
     for (const what of ['linkedin', 'email', 'views']) put(what, linkTile(t, phone, what, s.views))
     put('alie', alie(t, phone))
-    Object.keys(REPOS).forEach((key, i) => put(`alie-${key}`, repo(t, phone, key, i)))
+    for (const key of Object.keys(REPOS)) put(`alie-${key}`, repo(t, phone, key))
     BADGES.forEach((group, i) => put(`stack-${i + 1}`, stack(t, phone, group, theme)))
     put('stats', stats(t, phone, s))
   }
