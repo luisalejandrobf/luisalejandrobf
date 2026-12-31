@@ -2,8 +2,8 @@ name: Update profile
 
 on:
   schedule:
-    - cron: '30 13 * * *'
-      timezone: "America/New_York"
+    - cron: '0 6 * * *'
+      timezone: "America/Bogota"
   workflow_dispatch: # the "Run workflow" button
   push:
     paths: ['profile/**', '.github/workflows/profile.yml']
