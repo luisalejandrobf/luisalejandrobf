@@ -43,7 +43,8 @@ export async function languages() {
   const repos = []
   for (const owner of OWNERS)
     for (const repo of await (await get(`https://api.github.com/${owner}/repos?per_page=100`, { headers })).json())
-      if (!repo.fork && !repo.private) repos.push(await (await get(repo.languages_url, { headers })).json())
+      // This repository is left out, or the scripts that draw the cards would count as one of the languages.
+      if (!repo.fork && !repo.private && repo.name !== USER) repos.push(await (await get(repo.languages_url, { headers })).json())
   return topLanguages(repos)
 }
 
