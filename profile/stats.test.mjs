@@ -65,3 +65,13 @@ test('phone images stay on small screens when a visitor picks a fixed GitHub the
   assert.ok(sources.length)
   for (const [, media, file] of sources) assert.equal(media.includes('prefers-color-scheme: '), !file.includes('-phone'), file)
 })
+test('forks, private repositories and this repository do not count as languages', async t => {
+  const repo = (name, more) => ({ name, fork: false, private: false, languages_url: 'https://api.github.com/langs/' + name, ...more })
+  t.mock.method(globalThis, 'fetch', async url => {
+    if (url.includes('/users/')) return Response.json([repo('luisalejandrobf'), repo('app'), repo('copy', { fork: true }), repo('secret', { private: true })])
+    if (url.includes('/orgs/')) return Response.json([])
+    return Response.json(url.endsWith('/app') ? { Java: 10 } : { JavaScript: 10 })
+  })
+  const { languages } = await import('./data.mjs')
+  assert.deepEqual(await languages(), [['Java', 100]])
+})
