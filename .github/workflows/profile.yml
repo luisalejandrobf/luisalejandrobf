@@ -18,6 +18,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }} # the newest commit, in case another run saved numbers while this one waited
       - name: Test
         run: node --test profile/stats.test.mjs
       - name: Read the numbers and draw the images
@@ -32,5 +34,5 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Update profile numbers'
-          git pull --rebase
+          git pull --rebase -X theirs # if both changed the same numbers, keep the ones just read
           git push
