@@ -2,9 +2,8 @@ name: Update profile
 
 on:
   schedule:
-    - cron: '0 11 * * *' # every day at 6:00 AM in Bogotá (11:00 UTC)
-    - cron: '0 18 * * *' # trial at 1:00 PM
-    - cron: '20 11,18 * * *' # backups at 6:20 AM and 1:20 PM, since GitHub can skip a run on the hour
+    - cron: '30 13 * * *'
+      timezone: "America/New_York"
   workflow_dispatch: # the "Run workflow" button
   push:
     paths: ['profile/**', '.github/workflows/profile.yml']
