@@ -59,3 +59,9 @@ test('the README only uses images that exist, and uses all of them', () => {
   for (const name of used) assert.ok(existsSync(new URL('../assets/' + name, import.meta.url)), name)
   assert.deepEqual(readdirSync(new URL('../assets/', import.meta.url)).filter(f => !used.has(f)), [])
 })
+test('phone images stay on small screens when a visitor picks a fixed GitHub theme', () => {
+  const md = readFileSync(new URL('../README.md', import.meta.url), 'utf8')
+  const sources = [...md.matchAll(/<source media="([^"]+)" srcset="([^"]+)"/g)]
+  assert.ok(sources.length)
+  for (const [, media, file] of sources) assert.equal(media.includes('prefers-color-scheme: '), !file.includes('-phone'), file)
+})

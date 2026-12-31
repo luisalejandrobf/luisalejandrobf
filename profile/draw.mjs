@@ -140,6 +140,8 @@ function stack(t, phone, { title, badges }, theme) {
     body += at(x, y, `<rect x=".5" y=".5" width="${n1(w - 1)}" height="27" rx="6" stroke="${t.line}"/><g transform="translate(10 7) scale(.583)" fill="${b[theme]}">${b.icon}</g>` + text(b.name, 31, 18.7, 13, 'Medium', t.ink))
     x += w + gap
   }
+  // A solid background keeps the text readable if a phone's theme and the visitor's GitHub theme differ.
+  if (phone) body = `<rect width="${W}" height="${y + 28}" fill="${t.bg}"/>` + body
   return svg(W, y + 28, `${title}: ${badges.map(b => b.name).join(', ')}`, body)
 }
 
