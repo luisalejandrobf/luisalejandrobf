@@ -1,0 +1,36 @@
+name: Update profile
+
+on:
+  schedule:
+    - cron: '17 9 * * *' # every day at 4:17 AM in Bogotá
+  workflow_dispatch: # the "Run workflow" button
+  push:
+    paths: ['profile/**', '.github/workflows/profile.yml']
+
+permissions:
+  contents: write
+
+concurrency: profile-${{ github.ref }}
+
+jobs:
+  update:
+    runs-on: ubuntu-latest # free for public repositories
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Test
+        run: node --test profile/stats.test.mjs
+      - name: Read the numbers and draw the images
+        run: node profile/build.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Save what changed
+        if: ${{ !cancelled() }}
+        run: |
+          git add assets profile/stats.json
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update profile numbers'
+          git pull --rebase
+          git push
