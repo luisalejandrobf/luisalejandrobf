@@ -26,13 +26,6 @@ jobs:
         run: node profile/build.mjs
         env:
           GITHUB_TOKEN: ${{ github.token }}
-      - name: Save what changed
+      - name: Save the numbers in a single commit
         if: ${{ !cancelled() }}
-        run: |
-          git add assets profile/stats.json
-          git diff --cached --quiet && exit 0
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Update profile numbers'
-          git pull --rebase -X theirs # if both changed the same numbers, keep the ones just read
-          git push
+        run: bash profile/save.sh "$GITHUB_REF_NAME"
