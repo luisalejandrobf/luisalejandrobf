@@ -135,13 +135,14 @@ function repo(t, phone, key) {
 }
 
 // ---- tech stack: one image per group, with its badges wrapped into rows. The group titles are text in the README.
+// Each badge holds its official logo and the viewBox around it. A badge with "dark" and "light" colors uses them wherever its logo says currentColor.
 function stack(t, phone, { title, badges }, theme) {
   const W = phone ? 340 : 846, gap = 6
   let x = 0, y = 4, body = ''
   for (const b of badges) {
-    const w = n1(width(b.name, 13, 'Medium') + 42)
+    const w = n1(width(b.name, 13, 'Medium') + 44)
     if (x + w > W) { x = 0; y += 28 + gap }
-    body += at(x, y, `<rect x=".5" y=".5" width="${n1(w - 1)}" height="27" rx="6" stroke="${t.line}"/><g transform="translate(10 7) scale(.583)" fill="${b[theme]}">${b.icon}</g>` + text(b.name, 31, 18.7, 13, 'Medium', t.ink))
+    body += at(x, y, `<rect x=".5" y=".5" width="${n1(w - 1)}" height="27" rx="6" stroke="${t.line}"/><svg x="9" y="6" width="16" height="16" viewBox="${b.view}" fill="#000" stroke-linecap="butt" stroke-linejoin="miter"${b[theme] ? ` color="${b[theme]}"` : ''}>${b.icon}</svg>` + text(b.name, 32, 18.7, 13, 'Medium', t.ink))
     x += w + gap
   }
   // A solid background keeps the text readable if a phone's theme and the visitor's GitHub theme differ.
