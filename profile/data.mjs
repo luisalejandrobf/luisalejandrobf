@@ -48,5 +48,5 @@ export async function languages() {
   return topLanguages(repos)
 }
 
-// The README itself loads this counter invisibly on every visit. Reading the total here counts as one visit.
+// The README itself loads this counter invisibly on every visit. Reading the total here doesn't count as a visit.
 export const views = async () => parseViews(await (await get(`https://komarev.com/ghpvc/?username=${USER}`)).text())

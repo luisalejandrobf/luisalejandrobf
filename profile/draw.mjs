@@ -134,13 +134,13 @@ function repo(t, phone, key) {
     : iconTile(key, t, 18, 18, 44) + text(name, 78, 37, 16.5, 'SemiBold', t.blue) + text(lines.join(' '), 78, 58, 14, 'Regular', t.muted)))
 }
 
-// ---- tech stack: one image per group, with its badges wrapped into rows
+// ---- tech stack: one image per group, with its badges wrapped into rows. The group titles are text in the README.
 function stack(t, phone, { title, badges }, theme) {
-  const W = phone ? 340 : 846, left = phone ? 0 : 182, gap = 6
-  let x = left, y = phone ? 26 : 0, body = text(title, 0, phone ? 14 : 19, 14, 'SemiBold', t.ink)
+  const W = phone ? 340 : 846, gap = 6
+  let x = 0, y = 4, body = ''
   for (const b of badges) {
     const w = n1(width(b.name, 13, 'Medium') + 42)
-    if (x + w > W) { x = left; y += 28 + gap }
+    if (x + w > W) { x = 0; y += 28 + gap }
     body += at(x, y, `<rect x=".5" y=".5" width="${n1(w - 1)}" height="27" rx="6" stroke="${t.line}"/><g transform="translate(10 7) scale(.583)" fill="${b[theme]}">${b.icon}</g>` + text(b.name, 31, 18.7, 13, 'Medium', t.ink))
     x += w + gap
   }
